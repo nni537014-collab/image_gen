@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+/dist/
+
+# Configuration and Secrets
+.env
+.env.local
+
+# ComfyUI Local Pipeline Assets
+workflow_api.json
+*.png
+*.jpg
+*.jpeg
+
+# System Files
+.DS_Store
+Thumbs.db
